@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khairil Hamdi | IT Portfolio</title>
+  <meta name="description" content="Khairil Hamdi: Fresh Graduate Teknik Komputer, HSE & Safety Enthusiast, Sistem Monitoring Keselamatan, Microsoft Office. Mandor EHS dan pemegang sertifikat Ahli K3 Umum." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Khairil Hamdi | IT Portfolio" />
+  <meta property="og:description" content="Teknik Komputer, IoT, dan Keselamatan Kerja (K3/HSE)." />
+  <meta property="og:image" content="assets/Profil.jpg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="jsnav.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Khairil Hamdi","jobTitle":"Mandor Environment, Health & Safety (EHS)","alumniOf":"Universitas Teknologi Yogyakarta","email":"mailto:khairilhamdi10@gmail.com","sameAs":["https://www.linkedin.com/in/khairil-hamdi/","https://github.com/Hammdii"]}
+  </script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true"><span></span></div>
+  <div class="progress" id="progress"></div>
+  <div class="bg" aria-hidden="true"><i></i><i></i></div>
+
+  <!-- Floating Glass Navbar -->
+  <nav class="navbar" id="navbar" aria-label="Navigasi utama">
+    <button class="navbar-toggle" onclick="toggleNavbar()" aria-label="Buka menu" aria-controls="navbarLinks" aria-expanded="false">☰</button>
+    <div class="navbar-links" id="navbarLinks">
+      <span class="nav-indicator"></span>
+      <a href="#about" onclick="closeNavbar()">About</a>
+      <a href="#skills" onclick="closeNavbar()">Skills</a>
+      <a href="#projects" onclick="closeNavbar()">Projects</a>
+      <a href="#graphic-design" onclick="closeNavbar()">Design</a>
+      <a href="#experience" onclick="closeNavbar()">Experience</a>
+      <a href="#contact" onclick="closeNavbar()">Contact</a>
+    </div>
+  </nav>
+  <div class="nav-backdrop" onclick="closeNavbar()"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1 aria-label="Khairil Hamdi">
+          <span class="line"><span style="--i:0">Khairil</span></span>
+          <span class="line"><span style="--i:1">Hamdi</span></span>
+        </h1>
+        <p class="role rise" style="--i:3"><span class="typed" id="typed" data-roles='["Fresh Graduate Teknik Komputer","HSE &amp; Safety Enthusiast","Sistem Monitoring Keselamatan","Microsoft Office"]'>Fresh Graduate Teknik Komputer</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="sr-only">Fresh Graduate Teknik Komputer | HSE & Safety Enthusiast | Sistem Monitoring Keselamatan | Microsoft Office</p>
+        <div class="cta rise" style="--i:4">
+          <a class="btn btn-primary" href="#projects">Lihat Projects</a>
+          <a class="btn btn-ghost" href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-photo rise" style="--i:2">
+        <img src="assets/Profil.jpg" alt="Khairil Hamdi" class="profile-img" width="300" height="300" fetchpriority="high" />
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="section-box glow-border reveal">
+      <h2>About Me</h2>
+      <p>
+        Saya Khairil Hamdi, lulusan Teknik Komputer dari Universitas Teknologi Yogyakarta yang memiliki minat pada bidang Keselamatan dan Kesehatan Kerja (K3). Memiliki kemampuan dalam pengolahan data, dokumentasi, serta pemecahan masalah secara sistematis. Terbiasa bekerja secara terstruktur, teliti, dan mampu beradaptasi dengan lingkungan kerja yang dinamis. Memiliki ketertarikan untuk mengembangkan kompetensi di bidang HSE serta berkontribusi dalam menciptakan budaya kerja yang aman dan produktif.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-box reveal">
+      <h2>Skills</h2>
+      <h3 class="skills-group">Technical Skills</h3>
+      <div class="skills" data-stagger>
+        <div class="skill">Microsoft Office (Excel, Word, PowerPoint)</div>
+        <div class="skill">Data Analysis</div>
+        <div class="skill">Report Writing</div>
+        <div class="skill">Documentation Management</div>
+        <div class="skill">Basic Risk Assessment</div>
+        <div class="skill">Incident Reporting</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Presentation Skill</div>
+      </div>
+      <h3 class="skills-group">Soft Skills</h3>
+      <div class="skills" data-stagger>
+        <div class="skill">Communication</div>
+        <div class="skill">Teamwork</div>
+        <div class="skill">Adaptability</div>
+        <div class="skill">Attention to Detail</div>
+        <div class="skill">Analytical Thinking</div>
+        <div class="skill">Time Management</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certification">
+    <div class="section-box reveal">
+      <h2>Certification</h2>
+      <p>
+        <strong>Ahli K3 Umum</strong><br>
+        Kemnaker RI<br>
+        Diselenggarakan oleh PT Ajisaka Nusa Ilmu
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-box reveal">
+      <h2>Projects</h2>
+      <div class="projects" data-stagger>
+        <div class="card project-card">
+          <div class="thumb" onclick="openModal('smoke')">
+            <img src="assets/smoke.jpg" alt="IoT Smoke Monitoring" loading="lazy" decoding="async">
+            <span class="thumb-overlay">Lihat detail</span>
+          </div>
+          <div class="card-body">
+            <h3>IoT Smoke Monitoring</h3>
+            <p>Sistem pemantauan asap rokok</p>
+            <button class="read-more-btn" onclick="openModal('smoke')">Read More</button>
+          </div>
+        </div>
+        <div class="card project-card">
+          <div class="thumb" onclick="openModal('electric')">
+            <img src="assets/smartlistrik.jpeg" alt="Pemantauan Listrik" loading="lazy" decoding="async">
+            <span class="thumb-overlay">Lihat detail</span>
+          </div>
+          <div class="card-body">
+            <h3>Pemantauan Listrik</h3>
+            <p>Monitoring konsumsi daya listrik</p>
+            <button class="read-more-btn" onclick="openModal('electric')">Read More</button>
+          </div>
+        </div>
+        <div class="card project-card">
+          <div class="thumb" onclick="openModal('fire')">
+            <img src="assets/flame.jpeg" alt="Deteksi Kebakaran" loading="lazy" decoding="async">
+            <span class="thumb-overlay">Lihat detail</span>
+          </div>
+          <div class="card-body">
+            <h3>Deteksi Kebakaran</h3>
+            <p>Sistem deteksi dini kebakaran</p>
+            <button class="read-more-btn" onclick="openModal('fire')">Read More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="graphic-design">
+    <div class="section-box reveal">
+      <h2>Graphic Design</h2>
+      <div class="carousel" id="carousel">
+        <div class="carousel-container" id="carouselContainer">
+          <div class="carousel-slide"><img src="assets/design1.jpeg" alt="Design 1" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design2.jpeg" alt="Design 2" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design3.jpeg" alt="Design 3" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design4.jpeg" alt="Design 4" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design5.jpeg" alt="Design 5" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design6.png" alt="Design 6" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design8.png" alt="Design 8" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design9.jpeg" alt="Design 9" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/deesign10.jpeg" alt="Design 10" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design11.jpeg" alt="Design 11" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design12.jpeg" alt="Design 12" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design13.jpeg" alt="Design 13" loading="lazy" decoding="async"></div>
+          <div class="carousel-slide"><img src="assets/design14.jpeg" alt="Design 14" loading="lazy" decoding="async"></div>
+        </div>
+        <button class="carousel-btn prev" onclick="prevSlide()" aria-label="Slide sebelumnya">&#10094;</button>
+        <button class="carousel-btn next" onclick="nextSlide()" aria-label="Slide berikutnya">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()" aria-label="Tutup">&times;</button>
+      <img id="modalImage" src="" alt="Project Image" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <p id="modalTech"></p>
+      <p id="modalGithub"></p>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="section-box reveal">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article class="tl-job">
+          <div class="tl-card">
+            <h3>Mandor Environment, Health &amp; Safety (EHS)</h3>
+            <p class="tl-meta">PT Graha Cakra Mulia (GCM) | 2026 – Present</p>
+            <p>
+              Bertanggung jawab dalam mendukung penerapan Keselamatan dan Kesehatan Kerja (K3)
+              serta pengelolaan lingkungan di area operasional perusahaan melalui kegiatan
+              monitoring, inspeksi, pengawasan, dan tindak lanjut kondisi lapangan.
+            </p>
+            <h4 class="duties-title">Pengalaman selama bekerja sebagai Mandor EHS</h4>
+            <ul class="duties" data-stagger>
+              <li class="duty">
+                <strong>Fire Emergency Response &amp; Handling</strong>
+                <p>Terlibat dalam kegiatan penanganan kebakaran di area operasional, termasuk upaya penanggulangan awal dan pengendalian keadaan darurat untuk meminimalkan risiko terhadap pekerja, aset, dan lingkungan.</p>
+              </li>
+              <li class="duty">
+                <strong>APAR Inspection &amp; Monitoring</strong>
+                <p>Melaksanakan pemeriksaan dan monitoring rutin Alat Pemadam Api Ringan (APAR), meliputi kondisi fisik, tekanan, masa berlaku, kelengkapan, serta kesiapan APAR untuk digunakan dalam keadaan darurat.</p>
+              </li>
+              <li class="duty">
+                <strong>Hazardous Waste (LB3) Monitoring</strong>
+                <p>Melakukan monitoring pengelolaan Limbah Bahan Berbahaya dan Beracun (LB3), termasuk pemeriksaan kondisi tempat penyimpanan, pelabelan, dan penerapan ketentuan pengelolaan limbah di lingkungan perusahaan.</p>
+              </li>
+              <li class="duty">
+                <strong>Safety Talk &amp; Safety Awareness</strong>
+                <p>Mendukung pelaksanaan safety talk kepada karyawan untuk meningkatkan kesadaran terhadap potensi bahaya, penggunaan Alat Pelindung Diri (APD), serta penerapan prosedur keselamatan kerja.</p>
+              </li>
+              <li class="duty">
+                <strong>K3 Signage Monitoring &amp; Maintenance</strong>
+                <p>Melaksanakan monitoring, pemeriksaan, dan perawatan rambu-rambu K3 (safety signage) untuk memastikan informasi keselamatan tetap terlihat, terbaca, dan terpasang dengan baik di area operasional.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-box glow-border contact-box reveal">
+      <span class="orb" aria-hidden="true"></span>
+      <h2>Contact</h2>
+      <div class="contact-list" data-stagger>
+        <a class="contact-link" href="mailto:khairilhamdi10@gmail.com"><span>Email</span><b>khairilhamdi10@gmail.com</b></a>
+        <a class="contact-link" href="https://www.linkedin.com/in/khairil-hamdi/" target="_blank" rel="noopener"><span>LinkedIn</span><b>linkedin.com/in/khairil-hamdi</b></a>
+        <a class="contact-link" href="https://github.com/Hammdii" target="_blank" rel="noopener"><span>GitHub</span><b>github.com/Hammdii</b></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Khairil Hamdi. Built with HTML, CSS, and JavaScript.
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">&#8593;</button>
+</body>
+</html>
